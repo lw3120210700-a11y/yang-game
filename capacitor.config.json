@@ -1,0 +1,6 @@
+{
+  "appId": "com.yanggame.app",
+  "appName": "羊了个羊",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}

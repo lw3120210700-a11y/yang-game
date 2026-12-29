@@ -1,0 +1,16 @@
+{
+  "name": "yang-le-ge-yang-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "羊了个羊 - 牧场消消乐 Android App (Capacitor)",
+  "scripts": {
+    "sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.0",
+    "@capacitor/core": "^6.1.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.0"
+  }
+}
